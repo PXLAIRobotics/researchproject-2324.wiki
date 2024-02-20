@@ -24,6 +24,7 @@ Access to the cameras is password protected, so we need to get past an authentic
 
 Sample code for both cameras can be found below. This sample code implements a simple example that shows the camera images in an OpenCV window. Once it is retrieved the image can also be used for computer vision operations.
 
-[AXIS camera (sample code)](HOme)
-[D-Link camera (sample code)](HOme)
+[AXIS camera (sample code)](https://github.com/PXLAIRobotics/researchproject-2324/blob/main/camera_samples/axis_cam.py)
+
+[D-Link camera (sample code)](https://github.com/PXLAIRobotics/researchproject-2324/blob/main/camera_samples/dlink_cam.py)
 
