@@ -7,7 +7,7 @@ We're using two types of cameras during this project:
 
 |AXIS TPZ|D-Link|
 |--------|-------|
-|img|img|
+|<img src="https://github.com/PXLAIRobotics/researchproject-2324/blob/main/images/axis-m5525-e.webp" alt="drawing" width="200"/>|[img](https://github.com/PXLAIRobotics/researchproject-2324/blob/main/images/dlink-dcs-4602ev.png)|
 
 ## Prerequisites
 * The device that wants to retrieve the camera images (laptop) must be connected to the same network as the camera
