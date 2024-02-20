@@ -28,3 +28,7 @@ Sample code for both cameras can be found below. This sample code implements a s
 
 [D-Link camera (sample code)](https://github.com/PXLAIRobotics/researchproject-2324/blob/main/camera_samples/dlink_cam.py)
 
+## D-Link cameras
+
+As multiple D-Link cameras are set up, every camera will have its own IP and password. Information about all available cameras will be provided soon.
+
